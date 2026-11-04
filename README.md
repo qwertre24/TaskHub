@@ -1,6 +1,10 @@
-# TaskHub
+# TaskHub · Webhook 投递与故障回放平台
 
-TaskHub 的 Go 后端，使用 Gin 和 MySQL。在 GoLand 中打开项目根目录，并选择 Go 1.26 SDK。
+TaskHub 以商城向仓库同步已付款订单为例，演示 Webhook 异步投递、失败重试和手动重放。设计中的核心场景是仓库已生成待发货单但响应超时。TaskHub 使用相同事件 ID 重试，仓库按事件 ID 去重。
+
+目前已完成 Gin 服务和 MySQL 连接检查。投递、重试与回放功能按 [项目设计](DESIGN.md) 分阶段开发。
+
+在 GoLand 中打开项目根目录，并选择 Go 1.26 SDK。
 
 ## 本地运行
 
